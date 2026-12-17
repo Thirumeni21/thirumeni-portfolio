@@ -1,4 +1,4 @@
-// --- THIRUMENI O V PORTFOLIO ENGINE (SOFTWARES KNOWN SECTION TITLE UPDATE) ---
+// --- THIRUMENI O V PORTFOLIO ENGINE (AI VIDEO + PUMPA MOTION REEL UPDATE) ---
 
 const personalInfo = {
   name: "Thirumeni O V",
@@ -7,11 +7,44 @@ const personalInfo = {
   location: "India / Worldwide Remote",
   photoUrl: "https://lh3.googleusercontent.com/d/15jHZFGvpTLYUAIEC7Ls6zt0DnPiT91vL",
   photoFallback: "https://drive.google.com/thumbnail?id=15jHZFGvpTLYUAIEC7Ls6zt0DnPiT91vL&sz=w1000",
-  bio: "Creative Video Editor and UI/UX Designer proficient in DaVinci Resolve, Claude, Gemini AI, Figma, Adobe XD, Lightroom, Photoshop, and CapCut. Specializing in visual storytelling, 2D map animations, photo editing, and UI/UX design.",
+  bio: "Creative Video Editor and UI/UX Designer proficient in DaVinci Resolve, Higgsfield AI, Claude, Gemini AI, Figma, Adobe XD, Lightroom, Photoshop, and CapCut. Specializing in visual storytelling, AI video production, 2D map animations, photo editing, and UI/UX design.",
   status: "Available for Remote & Freelance"
 };
 
 const projects = [
+  {
+    id: 9,
+    title: "Higgsfield UGC — AI Creator Reel",
+    driveUrl: "https://drive.google.com/file/d/1q1lY44PT9JKgBTN2H9D2YNdV7SltPBbX/view?usp=sharing",
+    previewUrl: "https://drive.google.com/file/d/1q1lY44PT9JKgBTN2H9D2YNdV7SltPBbX/preview",
+    category: "ai",
+    categoryName: "AI Video · UGC",
+    software: ["Higgsfield AI", "AI UGC", "Social Ad Creative"],
+    description: "A user-generated-content style reel created entirely with Higgsfield AI. It has the natural, phone-shot feel of a real creator or customer video, giving brands authentic-looking social content without casting talent or organising a shoot.",
+    isFigma: false
+  },
+  {
+    id: 10,
+    title: "Higgsfield Ad — AI Cinematic Commercial",
+    driveUrl: "https://drive.google.com/file/d/1fGqzam6nbNlvcCrBbIO9ww6DmM6M19w-/view?usp=sharing",
+    previewUrl: "https://drive.google.com/file/d/1fGqzam6nbNlvcCrBbIO9ww6DmM6M19w-/preview",
+    category: "ai",
+    categoryName: "AI Video · Advertisement",
+    software: ["Higgsfield AI", "AI Commercial", "Cinematic Camera Look"],
+    description: "A fully AI-generated advertisement made with Higgsfield AI and directed so every shot looks like it was filmed on a real camera. It delivers a polished, premium commercial look with no physical production.",
+    isFigma: false
+  },
+  {
+    id: 11,
+    title: "Pumpa Reel — 2D Motion Graphics",
+    driveUrl: "https://drive.google.com/file/d/1C-61hWVRMq3U9bnQ0LBFYO6mJHAPjWVr/view?usp=drive_link",
+    previewUrl: "https://drive.google.com/file/d/1C-61hWVRMq3U9bnQ0LBFYO6mJHAPjWVr/preview",
+    category: "video",
+    categoryName: "Motion Graphic Video",
+    software: ["DaVinci Resolve", "Fusion", "2D Motion Graphics", "Kinetic Typography"],
+    description: "A Tamil talking-head reel enhanced with hand-built 2D motion graphics in DaVinci Resolve Fusion. Animated Tanglish captions and graphic overlays follow the speaker's words, keeping the message clear and the viewer watching.",
+    isFigma: false
+  },
   {
     id: 3,
     title: "YouTube Motion Graphic",
@@ -109,18 +142,24 @@ const services = [
   },
   {
     num: "02",
+    title: "AI Video Production",
+    description: "Producing AI-generated UGC reels and camera-real commercials with Higgsfield AI, from concept and prompting to the final edit.",
+    tags: ["Higgsfield AI", "AI UGC", "AI Commercials"]
+  },
+  {
+    num: "03",
     title: "2D Animation",
     description: "Creating route animations, map visuals, kinetic movement, and polished 2D overlays.",
     tags: ["Map Animation", "2D Motion", "Route Graphics"]
   },
   {
-    num: "03",
+    num: "04",
     title: "Motion Graphics",
     description: "Designing expressive motion systems, title treatments, visual effects, and smooth 3D-inspired movement.",
     tags: ["Motion Design", "3D Motion", "Visual Effects"]
   },
   {
-    num: "04",
+    num: "05",
     title: "UI/UX Design",
     description: "Designing intuitive interfaces, wireframes, and interactive prototypes with clarity and purpose.",
     tags: ["Figma", "UI/UX Design", "Wireframing"]
@@ -129,6 +168,7 @@ const services = [
 
 const softwareTools = [
   { name: "DaVinci Resolve", category: "Primary Color & Edit Suite", badgeColor: "#6366f1", logo: "https://cdn.simpleicons.org/davinciresolve/ffffff", badgeLetter: "Dv", desc: "Node Color Grading, Fairlight Audio, Fusion VFX & Cut Page" },
+  { name: "Higgsfield AI", category: "AI Video Generation", badgeColor: "#c6f432", logo: "", badgeLetter: "Hf", desc: "AI UGC Creators, Camera-Real Ad Shots & Cinematic AI Video" },
   { name: "Claude", category: "AI Creative Assistance", badgeColor: "#d97757", logo: "https://cdn.simpleicons.org/claude/ffffff", badgeLetter: "Cl", desc: "Creative Direction, Writing Support & Structured Idea Development" },
   { name: "Google Gemini", category: "AI Scripting & Visual Hooks", badgeColor: "#3b82f6", logo: "https://cdn.simpleicons.org/googlegemini/ffffff", badgeLetter: "Ge", desc: "AI Storyboarding, Content Ideation & Visual Scripting" },
   { name: "Figma", category: "UI/UX & Storyboarding", badgeColor: "#f43f5e", logo: "https://cdn.simpleicons.org/figma/ffffff", badgeLetter: "Fg", desc: "Interactive Prototypes, UI Layouts & Motion Wireframes" },
@@ -237,7 +277,7 @@ function renderApp() {
           </h1>
 
           <p class="hero-description">
-            Hi, I'm <strong style="color:#000;">${personalInfo.name}</strong>. I create commercial video edits, 2D map animations, photo enhancements, and interactive UI/UX designs using DaVinci Resolve, Claude, Gemini AI, Figma, Adobe XD, Lightroom, Photoshop, and CapCut.
+            Hi, I'm <strong style="color:#000;">${personalInfo.name}</strong>. I create commercial video edits, AI-generated ads and UGC, 2D map animations, photo enhancements, and interactive UI/UX designs using DaVinci Resolve, Higgsfield AI, Claude, Gemini AI, Figma, Adobe XD, Lightroom, Photoshop, and CapCut.
           </p>
 
           <div class="hero-actions">
@@ -263,6 +303,7 @@ function renderApp() {
         <div class="category-tabs">
           <button class="tab-btn ${state.selectedCategory === 'all' ? 'active' : ''}" onclick="window.selectCategory('all')">All Works (${projects.length})</button>
           <button class="tab-btn ${state.selectedCategory === 'video' ? 'active' : ''}" onclick="window.selectCategory('video')">Video Editing</button>
+          <button class="tab-btn ${state.selectedCategory === 'ai' ? 'active' : ''}" onclick="window.selectCategory('ai')">AI Video</button>
           <button class="tab-btn ${state.selectedCategory === 'uiux' ? 'active' : ''}" onclick="window.selectCategory('uiux')">UI/UX Design</button>
           <button class="tab-btn ${state.selectedCategory === 'animation' ? 'active' : ''}" onclick="window.selectCategory('animation')">2D Animation</button>
         </div>
@@ -337,8 +378,8 @@ function renderApp() {
             <div class="software-item-clean">
               <div style="display:flex; align-items:center; gap:0.8rem;">
                 <div class="software-badge-letter" style="background:${t.badgeColor};" title="${t.name}">
-                  <img src="${t.logo}" alt="${t.name} logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
-                  <span style="display:none;">${t.badgeLetter}</span>
+                  ${t.logo ? `<img src="${t.logo}" alt="${t.name} logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />` : ''}
+                  <span style="display:${t.logo ? 'none' : 'inline'};">${t.badgeLetter}</span>
                 </div>
                 <div>
                   <h4 style="font-size:1.1rem; color:#000;">${t.name}</h4>
@@ -362,7 +403,7 @@ function renderApp() {
           <div class="contact-card" style="display:flex; flex-direction:column; gap:2rem; justify-content:space-between;">
             <div>
               <h3 style="font-size:1.8rem; color:#000; margin-bottom:0.6rem;">START A PROJECT</h3>
-              <p style="font-size:0.95rem; color:var(--accent-silver);">I am available for video editing, 2D animations, photo editing, and UI/UX design assignments.</p>
+              <p style="font-size:0.95rem; color:var(--accent-silver);">I am available for video editing, AI video production, 2D animations, photo editing, and UI/UX design assignments.</p>
             </div>
 
             <div>
@@ -400,6 +441,7 @@ function renderApp() {
                 <select class="form-input" id="form-project-type">
                   <option value="Content Creation from Scratch">Content Creation from Scratch</option>
                   <option value="Reel Editing">Reel Editing</option>
+                  <option value="AI Video / UGC Ads">AI Video / UGC Ads</option>
                   <option value="Animation">Animation</option>
                   <option value="UI/UX">UI/UX</option>
                 </select>
@@ -424,7 +466,7 @@ function renderApp() {
             <span class="brand-dot"></span>
             <span style="font-family:var(--font-heading); font-weight:800; font-size:1.2rem; color:#000;">${personalInfo.name}</span>
           </div>
-          <p style="color:var(--accent-silver); max-width:500px;">Visual Storyteller, Video Editor & UI/UX Designer. Specializing in DaVinci Resolve, Claude, Gemini AI, Figma, Adobe XD, Lightroom, Photoshop, and CapCut.</p>
+          <p style="color:var(--accent-silver); max-width:500px;">Visual Storyteller, Video Editor & UI/UX Designer. Specializing in DaVinci Resolve, Higgsfield AI, Claude, Gemini AI, Figma, Adobe XD, Lightroom, Photoshop, and CapCut.</p>
           <div style="font-size:0.8rem; color:var(--accent-silver); opacity:0.6; border-top:1px solid rgba(155,117,201,0.2); padding-top:1.5rem; width:100%;">
             © ${new Date().getFullYear()} ${personalInfo.name}. All rights reserved. Portfolio.
           </div>
